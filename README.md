@@ -1,16 +1,88 @@
-# React + Vite
+VELOOP Rewards
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+About the Project
 
-Currently, two official plugins are available:
+VELOOP Rewards is a modern and responsive rewards engagement platform designed to present different ways users can participate in reward-based activities.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project provides a clean, attractive, and user-friendly interface featuring five main sections: Refer & Earn, Swap Center, Bonus VEs, Captcha Tasks, and Exchange Center.
 
-## React Compiler
+Each section has its own purpose, visual design, description, and call-to-action button to help users understand the available activities.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Main Features
 
-## Expanding the Oxlint configuration
+1. Refer & Earn
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Allows users to explore referral opportunities by inviting friends and earning rewards when eligible referral milestones are completed.
+
+2. Swap Center
+
+Introduces the option to swap or convert supported platform currencies and reward balances.
+
+3. Bonus VEs
+
+Highlights opportunities to earn additional VEs through eligible campaigns, activities, and promotions.
+
+4. Captcha Tasks
+
+Presents captcha-based verification activities through which users can complete eligible tasks and receive rewards.
+
+5. Exchange Center
+
+Provides an interface to explore supported reward redemption and exchange options.
+
+Design Highlights
+
+- Modern and professional fintech-inspired design.
+- Premium navy, blue, and gold color theme.
+- Responsive layout for desktop, tablet, and mobile devices.
+- Interactive buttons and navigation.
+- Feature-specific illustrations and visual elements.
+- Consistent design across all five banners.
+- Reusable React components.
+
+Technologies Used
+
+- React.js
+- Vite
+- JavaScript
+- CSS3
+- HTML5
+- Lucide React (icons)
+
+Getting Started
+
+To run the project locally:
+
+1. Clone the repository:
+   
+   git clone https://github.com/GangadhariSwetha74/velop-rewards.git
+
+2. Open the project folder:
+   
+   cd velop-rewards
+
+3. Install dependencies:
+   
+   npm install
+
+4. Start the development server:
+   
+   npm run dev
+
+5. Open the local URL displayed in your terminal.
+
+Production Build
+
+To create a production build, run:
+
+npm run build
+
+The production files will be generated in the "dist" folder.
+
+Project Repository
+
+GitHub: https://github.com/GangadhariSwetha74/velop-rewards
+
+---
+
+VELOOP Rewards – Making Reward Engagement Simple, Attractive, and Interactive.
