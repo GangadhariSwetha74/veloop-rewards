@@ -1,0 +1,116 @@
+.swap-center-banner {
+  width: 100%;
+  min-height: 420px;
+  padding: 55px 65px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: linear-gradient(120deg, #17243d, #344d70);
+  border: 1px solid rgba(224, 190, 120, 0.25);
+  color: #ffffff;
+}
+
+.swap-center-content {
+  max-width: 560px;
+  position: relative;
+  z-index: 2;
+}
+
+.swap-center-banner .banner-label {
+  color: #e7c98e;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.swap-center-content h2 {
+  font-size: 38px;
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.swap-center-content p {
+  color: #d1d9e8;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.swap-center-content button {
+  margin-top: 20px;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #e7c98e;
+  color: #17243d;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.swap-center-content button:hover {
+  transform: translateY(-3px);
+  background: #f5dca9;
+}
+
+.swap-center-content button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+.swap-center-content button:active {
+  transform: translateY(0) scale(0.97);
+}
+.swap-center-visual {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.swap-card {
+  width: 105px;
+  height: 130px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #e7c98e, #b98d4c);
+  color: #17243d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: 800;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.swap-card-secondary {
+  background: linear-gradient(145deg, #e5eaf2, #aab8cb);
+}
+
+.swap-arrow {
+  font-size: 35px;
+  color: #e7c98e;
+}
+
+@media (max-width: 700px) {
+  .swap-center-banner {
+    min-height: 380px;
+    padding: 35px 25px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .swap-center-content h2 {
+    font-size: 28px;
+  }
+
+  .swap-center-visual {
+    align-self: center;
+  }
+
+  .swap-card {
+    width: 75px;
+    height: 95px;
+    font-size: 24px;
+  }
+}

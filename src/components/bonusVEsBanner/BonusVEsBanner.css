@@ -1,0 +1,147 @@
+.bonus-ves-banner {
+  width: 100%;
+  min-height: 420px;
+  padding: 55px 65px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: linear-gradient(120deg, #202b49, #514b78);
+  border: 1px solid rgba(224, 190, 120, 0.25);
+  color: #ffffff;
+  margin-top: 24px;
+}
+
+.bonus-ves-content {
+  max-width: 560px;
+  position: relative;
+  z-index: 2;
+}
+
+.bonus-ves-banner .banner-label {
+  color: #e7c98e;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.bonus-ves-content h2 {
+  font-size: 38px;
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.bonus-ves-content p {
+  color: #d1d9e8;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.bonus-ves-content button {
+  margin-top: 20px;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #e7c98e;
+  color: #17243d;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.bonus-ves-content button:active {
+  transform: translateY(0) scale(0.97);
+}
+.bonus-ves-content button:hover {
+  transform: translateY(-3px);
+  background: #f5dca9;
+}
+
+.bonus-ves-content button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+.bonus-ves-visual {
+  width: 230px;
+  height: 230px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.bonus-coin {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #f5dca9, #b98d4c);
+  color: #17243d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 35px;
+  font-weight: 800;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.bonus-sparkle {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: #f5dca9;
+  font-size: 38px;
+  animation: bonusFloat 2s ease-in-out infinite;
+}
+
+.bonus-reward {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #514b78;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+@keyframes bonusFloat {
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (max-width: 700px) {
+  .bonus-ves-banner {
+    min-height: 380px;
+    padding: 35px 25px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .bonus-ves-content h2 {
+    font-size: 28px;
+  }
+
+  .bonus-ves-visual {
+    width: 150px;
+    height: 150px;
+    align-self: center;
+  }
+
+  .bonus-coin {
+    width: 80px;
+    height: 80px;
+    font-size: 27px;
+  }
+}

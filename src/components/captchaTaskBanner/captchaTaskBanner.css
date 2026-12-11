@@ -1,0 +1,148 @@
+.captcha-tasks-banner {
+  width: 100%;
+  min-height: 420px;
+  padding: 55px 65px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: linear-gradient(120deg, #17243d, #3d526d);
+  border: 1px solid rgba(224, 190, 120, 0.25);
+  color: #ffffff;
+  margin-top: 24px;
+}
+
+.captcha-tasks-content {
+  max-width: 560px;
+  position: relative;
+  z-index: 2;
+}
+
+.captcha-tasks-banner .banner-label {
+  color: #e7c98e;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.captcha-tasks-content h2 {
+  font-size: 38px;
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.captcha-tasks-content p {
+  color: #d1d9e8;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.captcha-tasks-content button {
+  margin-top: 20px;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #e7c98e;
+  color: #17243d;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.captcha-tasks-content button:hover {
+  transform: translateY(-3px);
+  background: #f5dca9;
+}
+
+.captcha-tasks-content button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+.captcha-tasks-content button:active {
+  transform: translateY(0) scale(0.97);
+}
+.captcha-tasks-visual {
+  width: 230px;
+  height: 230px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.captcha-card {
+  width: 155px;
+  height: 120px;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #17243d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.captcha-card span {
+  font-size: 45px;
+  color: #b98d4c;
+}
+
+.captcha-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.captcha-lines i {
+  width: 42px;
+  height: 7px;
+  border-radius: 5px;
+  background: #cbd3df;
+}
+
+.captcha-check {
+  position: absolute;
+  bottom: 15px;
+  right: 10px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #e7c98e;
+  color: #17243d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+@media (max-width: 700px) {
+  .captcha-tasks-banner {
+    min-height: 380px;
+    padding: 35px 25px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .captcha-tasks-content h2 {
+    font-size: 28px;
+  }
+
+  .captcha-tasks-visual {
+    width: 150px;
+    height: 150px;
+    align-self: center;
+  }
+
+  .captcha-card {
+    width: 110px;
+    height: 85px;
+  }
+}
